@@ -71,8 +71,6 @@ ARIMA, by contrast, is forecasting further into a test period where AAPL's price
 ```
 ├── data/
 │   └── AAPL.csv                  # Historical AAPL stock data
-├── docs/
-│   └── task_brief.pdf            # Original task specification
 ├── notebooks/
 │   └── stock_price_forecasting.ipynb
 ├── assets/                       # Result visualizations
